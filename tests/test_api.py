@@ -66,3 +66,4 @@ def test_simulated_errors(client, monkeypatch):
     with TestClient(app) as c:
         response = c.post("/predict", json={"text": "Superbe film, je recommande."})
     assert response.status_code == 500
+    assert False
